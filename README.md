@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hello, I'm Rômulo! 👋
 
-<!--
-**RomuloSEvangelista/RomuloSEvangelista** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="1000">
+<br><br>
 
-Here are some ideas to get you started:
+*🎭 Artista & Developer 💻*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Unindo o brilho dos holofotes à precisão dos algoritmos.
+
+🎓 Formado em Artes Cênicas | A arte de sentir e comunicar.
+
+🎓 Estudante de C.C. | A arte de processar e estruturar.
+
+🌱 Full Stack @ Serratec | Construindo o presente, um commit por vez.[loading... ⏳]
+
+💡Programar é a minha nova forma de dar vida a ideias. Se a arte é a pergunta, a tecnologia é uma das respostas mais fascinantes que encontrei.
+
+📫 Vamos trocar uma ideia sobre arte e código?
